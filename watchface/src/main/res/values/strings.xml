@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="watch_face_name">Circuit Board</string>
+    <string name="theme_color_label">Glow Color</string>
+    <string name="theme_red_label">Red</string>
+    <string name="theme_blue_label">Blue</string>
+    <string name="theme_orange_label">Orange</string>
+    <string name="theme_green_label">Green</string>
+    <string name="theme_purple_label">Purple</string>
+</resources>
+

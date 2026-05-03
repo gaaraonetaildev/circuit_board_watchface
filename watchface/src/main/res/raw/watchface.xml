@@ -1,0 +1,1268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WatchFace width="450" height="450" clipShape="CIRCLE">
+    <Metadata key="CLOCK_TYPE" value="DIGITAL" />
+    <Metadata key="PREVIEW_TIME" value="10:08:00" />
+
+    <UserConfigurations>
+        <ColorConfiguration id="themeColor" displayName="theme_color_label" defaultValue="red">
+            <!-- Keep id="red" as the green palette so existing favorites saved with the old red default migrate green. -->
+            <ColorOption id="red" displayName="theme_green_label" colors="#30F060 #15983A #082710 #9DFFB7" />
+            <ColorOption id="blue" displayName="theme_blue_label" colors="#2EA7FF #1266B8 #071B35 #8FD7FF" />
+            <ColorOption id="orange" displayName="theme_orange_label" colors="#FF8A1F #C24B09 #341507 #FFD09A" />
+            <ColorOption id="classic_red" displayName="theme_red_label" colors="#FF2033 #B31221 #3A090D #FF6B74" />
+            <ColorOption id="purple" displayName="theme_purple_label" colors="#B45CFF #7426C7 #220835 #E2B5FF" />
+        </ColorConfiguration>
+    </UserConfigurations>
+
+    <Scene>
+        <PartDraw x="0" y="0" width="450" height="450">
+            <Ellipse x="0" y="0" width="450" height="450">
+                <Fill color="#000000" />
+            </Ellipse>
+        </PartDraw>
+
+        <PartImage x="0" y="0" width="450" height="450" alpha="170" tintColor="[CONFIGURATION.themeColor.0]">
+            <Variant mode="AMBIENT" target="alpha" value="50" />
+            <Image resource="circuit_board_texture" />
+        </PartImage>
+
+        <PartDraw x="0" y="0" width="450" height="450">
+            <Ellipse x="14" y="14" width="422" height="422">
+                <Stroke color="[CONFIGURATION.themeColor.2]" thickness="20" />
+            </Ellipse>
+            <Ellipse x="22" y="22" width="406" height="406">
+                <Stroke color="[CONFIGURATION.themeColor.1]" thickness="3" />
+            </Ellipse>
+            <Ellipse x="31" y="31" width="388" height="388">
+                <Stroke color="[CONFIGURATION.themeColor.0]" thickness="2" />
+            </Ellipse>
+        </PartDraw>
+
+        <Group name="circuit_glow" x="0" y="0" width="450" height="450" alpha="230">
+            <Variant mode="AMBIENT" target="alpha" value="65" />
+            <PartDraw x="0" y="0" width="450" height="450">
+                <Line x1="70" y1="112" x2="170" y2="112">
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="3" />
+                </Line>
+                <Line x1="280" y1="112" x2="380" y2="112">
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="3" />
+                </Line>
+                <Line x1="68" y1="336" x2="170" y2="336">
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="3" />
+                </Line>
+                <Line x1="280" y1="336" x2="382" y2="336">
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="3" />
+                </Line>
+                <Line x1="112" y1="68" x2="112" y2="158">
+                    <Stroke color="[CONFIGURATION.themeColor.1]" thickness="2" />
+                </Line>
+                <Line x1="338" y1="68" x2="338" y2="158">
+                    <Stroke color="[CONFIGURATION.themeColor.1]" thickness="2" />
+                </Line>
+                <Line x1="112" y1="292" x2="112" y2="382">
+                    <Stroke color="[CONFIGURATION.themeColor.1]" thickness="2" />
+                </Line>
+                <Line x1="338" y1="292" x2="338" y2="382">
+                    <Stroke color="[CONFIGURATION.themeColor.1]" thickness="2" />
+                </Line>
+                <Ellipse x="61" y="103" width="18" height="18">
+                    <Fill color="[CONFIGURATION.themeColor.0]" />
+                </Ellipse>
+                <Ellipse x="371" y="103" width="18" height="18">
+                    <Fill color="[CONFIGURATION.themeColor.0]" />
+                </Ellipse>
+                <Ellipse x="61" y="327" width="18" height="18">
+                    <Fill color="[CONFIGURATION.themeColor.0]" />
+                </Ellipse>
+                <Ellipse x="371" y="327" width="18" height="18">
+                    <Fill color="[CONFIGURATION.themeColor.0]" />
+                </Ellipse>
+                <Ellipse x="104" y="60" width="16" height="16">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                </Ellipse>
+                <Ellipse x="330" y="60" width="16" height="16">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                </Ellipse>
+                <Ellipse x="104" y="374" width="16" height="16">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                </Ellipse>
+                <Ellipse x="330" y="374" width="16" height="16">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                </Ellipse>
+            </PartDraw>
+        </Group>
+
+        <PartDraw x="0" y="0" width="450" height="450">
+            <RoundRectangle x="57" y="147" width="336" height="142" cornerRadiusX="20" cornerRadiusY="20">
+                <Fill color="#050506" />
+                <Stroke color="[CONFIGURATION.themeColor.1]" thickness="2" />
+            </RoundRectangle>
+            <RoundRectangle x="71" y="161" width="308" height="114" cornerRadiusX="14" cornerRadiusY="14">
+                <Fill color="#020203" />
+                <Stroke color="[CONFIGURATION.themeColor.0]" thickness="2" />
+            </RoundRectangle>
+            <Rectangle x="81" y="172" width="288" height="2">
+                <Fill color="[CONFIGURATION.themeColor.2]" />
+            </Rectangle>
+            <Rectangle x="81" y="262" width="288" height="2">
+                <Fill color="[CONFIGURATION.themeColor.2]" />
+            </Rectangle>
+        </PartDraw>
+
+
+
+        <Group name="segmented_time" x="0" y="0" width="450" height="450">
+            <Variant mode="AMBIENT" target="alpha" value="210" />
+
+        <Group name="hour_tens_inactive" x="94" y="176" width="54" height="88" alpha="150">
+            <Variant mode="AMBIENT" target="alpha" value="42" />
+            <PartDraw x="0" y="0" width="54" height="88">
+                <RoundRectangle x="7" y="0" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="#4A1018" />
+                </RoundRectangle>
+                <RoundRectangle x="43" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="#4A1018" />
+                </RoundRectangle>
+                <RoundRectangle x="43" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="#4A1018" />
+                </RoundRectangle>
+                <RoundRectangle x="7" y="78" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="#4A1018" />
+                </RoundRectangle>
+                <RoundRectangle x="1" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="#4A1018" />
+                </RoundRectangle>
+                <RoundRectangle x="1" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="#4A1018" />
+                </RoundRectangle>
+                <RoundRectangle x="7" y="39" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="#4A1018" />
+                </RoundRectangle>
+            </PartDraw>
+        </Group>
+
+        <Group name="hour_units_inactive" x="151" y="176" width="54" height="88" alpha="150">
+            <Variant mode="AMBIENT" target="alpha" value="42" />
+            <PartDraw x="0" y="0" width="54" height="88">
+                <RoundRectangle x="7" y="0" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="#4A1018" />
+                </RoundRectangle>
+                <RoundRectangle x="43" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="#4A1018" />
+                </RoundRectangle>
+                <RoundRectangle x="43" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="#4A1018" />
+                </RoundRectangle>
+                <RoundRectangle x="7" y="78" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="#4A1018" />
+                </RoundRectangle>
+                <RoundRectangle x="1" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="#4A1018" />
+                </RoundRectangle>
+                <RoundRectangle x="1" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="#4A1018" />
+                </RoundRectangle>
+                <RoundRectangle x="7" y="39" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="#4A1018" />
+                </RoundRectangle>
+            </PartDraw>
+        </Group>
+
+        <Group name="minute_tens_inactive" x="245" y="176" width="54" height="88" alpha="150">
+            <Variant mode="AMBIENT" target="alpha" value="42" />
+            <PartDraw x="0" y="0" width="54" height="88">
+                <RoundRectangle x="7" y="0" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="#4A1018" />
+                </RoundRectangle>
+                <RoundRectangle x="43" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="#4A1018" />
+                </RoundRectangle>
+                <RoundRectangle x="43" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="#4A1018" />
+                </RoundRectangle>
+                <RoundRectangle x="7" y="78" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="#4A1018" />
+                </RoundRectangle>
+                <RoundRectangle x="1" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="#4A1018" />
+                </RoundRectangle>
+                <RoundRectangle x="1" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="#4A1018" />
+                </RoundRectangle>
+                <RoundRectangle x="7" y="39" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="#4A1018" />
+                </RoundRectangle>
+            </PartDraw>
+        </Group>
+
+        <Group name="minute_units_inactive" x="302" y="176" width="54" height="88" alpha="150">
+            <Variant mode="AMBIENT" target="alpha" value="42" />
+            <PartDraw x="0" y="0" width="54" height="88">
+                <RoundRectangle x="7" y="0" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="#4A1018" />
+                </RoundRectangle>
+                <RoundRectangle x="43" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="#4A1018" />
+                </RoundRectangle>
+                <RoundRectangle x="43" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="#4A1018" />
+                </RoundRectangle>
+                <RoundRectangle x="7" y="78" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="#4A1018" />
+                </RoundRectangle>
+                <RoundRectangle x="1" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="#4A1018" />
+                </RoundRectangle>
+                <RoundRectangle x="1" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="#4A1018" />
+                </RoundRectangle>
+                <RoundRectangle x="7" y="39" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="#4A1018" />
+                </RoundRectangle>
+            </PartDraw>
+        </Group>
+
+        <Group name="colon_inactive" x="219" y="176" width="20" height="88" alpha="150">
+            <Variant mode="AMBIENT" target="alpha" value="42" />
+            <PartDraw x="0" y="0" width="20" height="88">
+                <RoundRectangle x="5" y="23" width="10" height="10" cornerRadiusX="3" cornerRadiusY="3"><Fill color="#4A1018" /></RoundRectangle>
+                <RoundRectangle x="5" y="55" width="10" height="10" cornerRadiusX="3" cornerRadiusY="3"><Fill color="#4A1018" /></RoundRectangle>
+            </PartDraw>
+        </Group>
+
+        <Group name="colon_active" x="219" y="176" width="20" height="88">
+            <Variant mode="AMBIENT" target="alpha" value="180" />
+            <PartDraw x="0" y="0" width="20" height="88">
+                <RoundRectangle x="5" y="23" width="10" height="10" cornerRadiusX="3" cornerRadiusY="3"><Fill color="[CONFIGURATION.themeColor.3]" /><Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" /></RoundRectangle>
+                <RoundRectangle x="5" y="55" width="10" height="10" cornerRadiusX="3" cornerRadiusY="3"><Fill color="[CONFIGURATION.themeColor.3]" /><Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" /></RoundRectangle>
+            </PartDraw>
+        </Group>
+
+        <Group name="hour_tens_active" x="94" y="176" width="54" height="88">
+            <Variant mode="AMBIENT" target="alpha" value="180" />
+            <Condition>
+                <Expressions>
+            <Expression name="is_0"><![CDATA[[HOUR_TENS_DIGIT] == 0]]></Expression>
+            <Expression name="is_1"><![CDATA[[HOUR_TENS_DIGIT] == 1]]></Expression>
+            <Expression name="is_2"><![CDATA[[HOUR_TENS_DIGIT] == 2]]></Expression>
+            <Expression name="is_3"><![CDATA[[HOUR_TENS_DIGIT] == 3]]></Expression>
+            <Expression name="is_4"><![CDATA[[HOUR_TENS_DIGIT] == 4]]></Expression>
+            <Expression name="is_5"><![CDATA[[HOUR_TENS_DIGIT] == 5]]></Expression>
+            <Expression name="is_6"><![CDATA[[HOUR_TENS_DIGIT] == 6]]></Expression>
+            <Expression name="is_7"><![CDATA[[HOUR_TENS_DIGIT] == 7]]></Expression>
+            <Expression name="is_8"><![CDATA[[HOUR_TENS_DIGIT] == 8]]></Expression>
+            <Expression name="is_9"><![CDATA[[HOUR_TENS_DIGIT] == 9]]></Expression>
+                </Expressions>
+            <Compare expression="is_0">
+                <PartDraw x="0" y="0" width="54" height="88">
+                    <RoundRectangle x="7" y="0" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="78" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="1" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="1" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                </PartDraw>
+            </Compare>
+            <Compare expression="is_1">
+                <PartDraw x="0" y="0" width="54" height="88">
+                    <RoundRectangle x="43" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                </PartDraw>
+            </Compare>
+            <Compare expression="is_2">
+                <PartDraw x="0" y="0" width="54" height="88">
+                    <RoundRectangle x="7" y="0" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="39" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="1" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="78" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                </PartDraw>
+            </Compare>
+            <Compare expression="is_3">
+                <PartDraw x="0" y="0" width="54" height="88">
+                    <RoundRectangle x="7" y="0" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="39" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="78" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                </PartDraw>
+            </Compare>
+            <Compare expression="is_4">
+                <PartDraw x="0" y="0" width="54" height="88">
+                    <RoundRectangle x="1" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="39" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                </PartDraw>
+            </Compare>
+            <Compare expression="is_5">
+                <PartDraw x="0" y="0" width="54" height="88">
+                    <RoundRectangle x="7" y="0" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="1" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="39" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="78" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                </PartDraw>
+            </Compare>
+            <Compare expression="is_6">
+                <PartDraw x="0" y="0" width="54" height="88">
+                    <RoundRectangle x="7" y="0" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="1" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="39" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="1" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="78" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                </PartDraw>
+            </Compare>
+            <Compare expression="is_7">
+                <PartDraw x="0" y="0" width="54" height="88">
+                    <RoundRectangle x="7" y="0" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                </PartDraw>
+            </Compare>
+            <Compare expression="is_8">
+                <PartDraw x="0" y="0" width="54" height="88">
+                    <RoundRectangle x="7" y="0" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="78" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="1" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="1" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="39" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                </PartDraw>
+            </Compare>
+            <Compare expression="is_9">
+                <PartDraw x="0" y="0" width="54" height="88">
+                    <RoundRectangle x="7" y="0" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="78" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="1" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="39" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                </PartDraw>
+            </Compare>
+            </Condition>
+        </Group>
+
+        <Group name="hour_units_active" x="151" y="176" width="54" height="88">
+            <Variant mode="AMBIENT" target="alpha" value="180" />
+            <Condition>
+                <Expressions>
+            <Expression name="is_0"><![CDATA[[HOUR_UNITS_DIGIT] == 0]]></Expression>
+            <Expression name="is_1"><![CDATA[[HOUR_UNITS_DIGIT] == 1]]></Expression>
+            <Expression name="is_2"><![CDATA[[HOUR_UNITS_DIGIT] == 2]]></Expression>
+            <Expression name="is_3"><![CDATA[[HOUR_UNITS_DIGIT] == 3]]></Expression>
+            <Expression name="is_4"><![CDATA[[HOUR_UNITS_DIGIT] == 4]]></Expression>
+            <Expression name="is_5"><![CDATA[[HOUR_UNITS_DIGIT] == 5]]></Expression>
+            <Expression name="is_6"><![CDATA[[HOUR_UNITS_DIGIT] == 6]]></Expression>
+            <Expression name="is_7"><![CDATA[[HOUR_UNITS_DIGIT] == 7]]></Expression>
+            <Expression name="is_8"><![CDATA[[HOUR_UNITS_DIGIT] == 8]]></Expression>
+            <Expression name="is_9"><![CDATA[[HOUR_UNITS_DIGIT] == 9]]></Expression>
+                </Expressions>
+            <Compare expression="is_0">
+                <PartDraw x="0" y="0" width="54" height="88">
+                    <RoundRectangle x="7" y="0" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="78" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="1" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="1" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                </PartDraw>
+            </Compare>
+            <Compare expression="is_1">
+                <PartDraw x="0" y="0" width="54" height="88">
+                    <RoundRectangle x="43" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                </PartDraw>
+            </Compare>
+            <Compare expression="is_2">
+                <PartDraw x="0" y="0" width="54" height="88">
+                    <RoundRectangle x="7" y="0" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="39" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="1" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="78" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                </PartDraw>
+            </Compare>
+            <Compare expression="is_3">
+                <PartDraw x="0" y="0" width="54" height="88">
+                    <RoundRectangle x="7" y="0" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="39" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="78" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                </PartDraw>
+            </Compare>
+            <Compare expression="is_4">
+                <PartDraw x="0" y="0" width="54" height="88">
+                    <RoundRectangle x="1" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="39" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                </PartDraw>
+            </Compare>
+            <Compare expression="is_5">
+                <PartDraw x="0" y="0" width="54" height="88">
+                    <RoundRectangle x="7" y="0" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="1" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="39" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="78" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                </PartDraw>
+            </Compare>
+            <Compare expression="is_6">
+                <PartDraw x="0" y="0" width="54" height="88">
+                    <RoundRectangle x="7" y="0" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="1" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="39" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="1" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="78" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                </PartDraw>
+            </Compare>
+            <Compare expression="is_7">
+                <PartDraw x="0" y="0" width="54" height="88">
+                    <RoundRectangle x="7" y="0" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                </PartDraw>
+            </Compare>
+            <Compare expression="is_8">
+                <PartDraw x="0" y="0" width="54" height="88">
+                    <RoundRectangle x="7" y="0" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="78" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="1" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="1" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="39" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                </PartDraw>
+            </Compare>
+            <Compare expression="is_9">
+                <PartDraw x="0" y="0" width="54" height="88">
+                    <RoundRectangle x="7" y="0" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="78" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="1" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="39" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                </PartDraw>
+            </Compare>
+            </Condition>
+        </Group>
+
+        <Group name="minute_tens_active" x="245" y="176" width="54" height="88">
+            <Variant mode="AMBIENT" target="alpha" value="180" />
+            <Condition>
+                <Expressions>
+            <Expression name="is_0"><![CDATA[[MINUTE_TENS_DIGIT] == 0]]></Expression>
+            <Expression name="is_1"><![CDATA[[MINUTE_TENS_DIGIT] == 1]]></Expression>
+            <Expression name="is_2"><![CDATA[[MINUTE_TENS_DIGIT] == 2]]></Expression>
+            <Expression name="is_3"><![CDATA[[MINUTE_TENS_DIGIT] == 3]]></Expression>
+            <Expression name="is_4"><![CDATA[[MINUTE_TENS_DIGIT] == 4]]></Expression>
+            <Expression name="is_5"><![CDATA[[MINUTE_TENS_DIGIT] == 5]]></Expression>
+            <Expression name="is_6"><![CDATA[[MINUTE_TENS_DIGIT] == 6]]></Expression>
+            <Expression name="is_7"><![CDATA[[MINUTE_TENS_DIGIT] == 7]]></Expression>
+            <Expression name="is_8"><![CDATA[[MINUTE_TENS_DIGIT] == 8]]></Expression>
+            <Expression name="is_9"><![CDATA[[MINUTE_TENS_DIGIT] == 9]]></Expression>
+                </Expressions>
+            <Compare expression="is_0">
+                <PartDraw x="0" y="0" width="54" height="88">
+                    <RoundRectangle x="7" y="0" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="78" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="1" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="1" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                </PartDraw>
+            </Compare>
+            <Compare expression="is_1">
+                <PartDraw x="0" y="0" width="54" height="88">
+                    <RoundRectangle x="43" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                </PartDraw>
+            </Compare>
+            <Compare expression="is_2">
+                <PartDraw x="0" y="0" width="54" height="88">
+                    <RoundRectangle x="7" y="0" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="39" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="1" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="78" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                </PartDraw>
+            </Compare>
+            <Compare expression="is_3">
+                <PartDraw x="0" y="0" width="54" height="88">
+                    <RoundRectangle x="7" y="0" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="39" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="78" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                </PartDraw>
+            </Compare>
+            <Compare expression="is_4">
+                <PartDraw x="0" y="0" width="54" height="88">
+                    <RoundRectangle x="1" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="39" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                </PartDraw>
+            </Compare>
+            <Compare expression="is_5">
+                <PartDraw x="0" y="0" width="54" height="88">
+                    <RoundRectangle x="7" y="0" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="1" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="39" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="78" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                </PartDraw>
+            </Compare>
+            <Compare expression="is_6">
+                <PartDraw x="0" y="0" width="54" height="88">
+                    <RoundRectangle x="7" y="0" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="1" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="39" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="1" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="78" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                </PartDraw>
+            </Compare>
+            <Compare expression="is_7">
+                <PartDraw x="0" y="0" width="54" height="88">
+                    <RoundRectangle x="7" y="0" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                </PartDraw>
+            </Compare>
+            <Compare expression="is_8">
+                <PartDraw x="0" y="0" width="54" height="88">
+                    <RoundRectangle x="7" y="0" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="78" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="1" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="1" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="39" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                </PartDraw>
+            </Compare>
+            <Compare expression="is_9">
+                <PartDraw x="0" y="0" width="54" height="88">
+                    <RoundRectangle x="7" y="0" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="78" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="1" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="39" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                </PartDraw>
+            </Compare>
+            </Condition>
+        </Group>
+
+        <Group name="minute_units_active" x="302" y="176" width="54" height="88">
+            <Variant mode="AMBIENT" target="alpha" value="180" />
+            <Condition>
+                <Expressions>
+            <Expression name="is_0"><![CDATA[[MINUTE_UNITS_DIGIT] == 0]]></Expression>
+            <Expression name="is_1"><![CDATA[[MINUTE_UNITS_DIGIT] == 1]]></Expression>
+            <Expression name="is_2"><![CDATA[[MINUTE_UNITS_DIGIT] == 2]]></Expression>
+            <Expression name="is_3"><![CDATA[[MINUTE_UNITS_DIGIT] == 3]]></Expression>
+            <Expression name="is_4"><![CDATA[[MINUTE_UNITS_DIGIT] == 4]]></Expression>
+            <Expression name="is_5"><![CDATA[[MINUTE_UNITS_DIGIT] == 5]]></Expression>
+            <Expression name="is_6"><![CDATA[[MINUTE_UNITS_DIGIT] == 6]]></Expression>
+            <Expression name="is_7"><![CDATA[[MINUTE_UNITS_DIGIT] == 7]]></Expression>
+            <Expression name="is_8"><![CDATA[[MINUTE_UNITS_DIGIT] == 8]]></Expression>
+            <Expression name="is_9"><![CDATA[[MINUTE_UNITS_DIGIT] == 9]]></Expression>
+                </Expressions>
+            <Compare expression="is_0">
+                <PartDraw x="0" y="0" width="54" height="88">
+                    <RoundRectangle x="7" y="0" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="78" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="1" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="1" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                </PartDraw>
+            </Compare>
+            <Compare expression="is_1">
+                <PartDraw x="0" y="0" width="54" height="88">
+                    <RoundRectangle x="43" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                </PartDraw>
+            </Compare>
+            <Compare expression="is_2">
+                <PartDraw x="0" y="0" width="54" height="88">
+                    <RoundRectangle x="7" y="0" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="39" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="1" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="78" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                </PartDraw>
+            </Compare>
+            <Compare expression="is_3">
+                <PartDraw x="0" y="0" width="54" height="88">
+                    <RoundRectangle x="7" y="0" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="39" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="78" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                </PartDraw>
+            </Compare>
+            <Compare expression="is_4">
+                <PartDraw x="0" y="0" width="54" height="88">
+                    <RoundRectangle x="1" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="39" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                </PartDraw>
+            </Compare>
+            <Compare expression="is_5">
+                <PartDraw x="0" y="0" width="54" height="88">
+                    <RoundRectangle x="7" y="0" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="1" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="39" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="78" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                </PartDraw>
+            </Compare>
+            <Compare expression="is_6">
+                <PartDraw x="0" y="0" width="54" height="88">
+                    <RoundRectangle x="7" y="0" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="1" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="39" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="1" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="78" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                </PartDraw>
+            </Compare>
+            <Compare expression="is_7">
+                <PartDraw x="0" y="0" width="54" height="88">
+                    <RoundRectangle x="7" y="0" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                </PartDraw>
+            </Compare>
+            <Compare expression="is_8">
+                <PartDraw x="0" y="0" width="54" height="88">
+                    <RoundRectangle x="7" y="0" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="78" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="1" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="1" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="39" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                </PartDraw>
+            </Compare>
+            <Compare expression="is_9">
+                <PartDraw x="0" y="0" width="54" height="88">
+                    <RoundRectangle x="7" y="0" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="43" y="47" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="78" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="1" y="8" width="10" height="32" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                    <RoundRectangle x="7" y="39" width="40" height="10" cornerRadiusX="3" cornerRadiusY="3">
+                    <Fill color="[CONFIGURATION.themeColor.3]" />
+                    <Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" />
+                </RoundRectangle>
+                </PartDraw>
+            </Compare>
+            </Condition>
+        </Group>
+        </Group>
+
+        <PartDraw x="0" y="0" width="450" height="450" alpha="85">
+            <Variant mode="AMBIENT" target="alpha" value="20" />
+            <Ellipse x="42" y="20" width="366" height="168">
+                <Stroke color="#FFFFFF" thickness="2" />
+            </Ellipse>
+            <Line x1="112" y1="78" x2="338" y2="56">
+                <Stroke color="#FFFFFF" thickness="2" />
+            </Line>
+        </PartDraw>
+    </Scene>
+</WatchFace>
