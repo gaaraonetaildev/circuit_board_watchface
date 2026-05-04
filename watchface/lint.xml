@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<lint>
+    <!-- Watch Face Format resources are referenced by the Wear OS runtime from raw XML. -->
+    <issue id="UnusedResources">
+        <ignore path="src/main/res/raw/watchface.xml" />
+        <ignore path="src/main/res/xml/watch_face_info.xml" />
+        <ignore path="src/main/res/drawable/preview.xml" />
+        <ignore path="src/main/res/drawable-nodpi/circuit_board_texture.png" />
+        <ignore path="src/main/res/values/strings.xml" />
+    </issue>
+
+    <!-- Stay on the installed Play-ready SDK/Gradle pair until this project intentionally upgrades. -->
+    <issue id="AndroidGradlePluginVersion">
+        <ignore path="../gradle/wrapper/gradle-wrapper.properties" />
+    </issue>
+    <issue id="GradleDependency">
+        <ignore path="build.gradle.kts" />
+    </issue>
+</lint>

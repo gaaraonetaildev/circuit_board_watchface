@@ -17,6 +17,24 @@ The debug APK is created at:
 watchface\build\outputs\apk\debug\watchface-debug.apk
 ```
 
+## Release Readiness
+
+Run the clean local validation pass before creating a Play Console upload:
+
+```powershell
+$env:JAVA_HOME='C:\Program Files\Android\Android Studio\jbr'
+.\gradlew.bat :watchface:assembleDebug :watchface:lintDebug --warning-mode all
+.\gradlew.bat :watchface:assembleRelease :watchface:bundleRelease --warning-mode all
+```
+
+The Play Console bundle is created at:
+
+```text
+watchface\build\outputs\bundle\release\watchface-release.aab
+```
+
+Before uploading to Google Play, replace the temporary debug release signing with a real upload keystore.
+
 ## Install
 
 ```powershell
@@ -30,4 +48,3 @@ watchface\build\outputs\apk\debug\watchface-debug.apk
 ```
 
 If the broadcast does not switch automatically, long-press the current watch face on the device/emulator and select `Circuit Board`.
-

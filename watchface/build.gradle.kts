@@ -11,18 +11,18 @@ android {
         minSdk = 34
         targetSdk = 36
         versionCode = 1
-        versionName = "0.1.0"
+        versionName = "1.0.0"
     }
 
     buildTypes {
-        debug {
-            isMinifyEnabled = true
-            isShrinkResources = false
-        }
         release {
             isMinifyEnabled = true
-            isShrinkResources = false
+            isShrinkResources = true
             signingConfig = signingConfigs.getByName("debug")
         }
+    }
+
+    lint {
+        lintConfig = file("lint.xml")
     }
 }

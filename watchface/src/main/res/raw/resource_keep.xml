@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@raw/watchface,@xml/watch_face_info,@drawable/preview,@drawable/circuit_board_texture,@string/watch_face_name,@string/theme_color_label,@string/theme_red_label,@string/theme_blue_label,@string/theme_orange_label,@string/theme_green_label,@string/theme_purple_label" />
