@@ -37,7 +37,7 @@ android {
         applicationId = "com.watchfaces.circuitboard"
         minSdk = 34
         targetSdk = 36
-        versionCode = 2
+        versionCode = 8
         versionName = "1.0.0"
     }
 

@@ -21,15 +21,12 @@
             </Ellipse>
         </PartDraw>
 
-        <PartImage x="0" y="0" width="450" height="450" alpha="225" tintColor="[CONFIGURATION.themeColor.0]">
+        <PartImage x="0" y="0" width="450" height="450" alpha="225">
             <Variant mode="AMBIENT" target="alpha" value="82" />
             <Image resource="circuit_board_texture" />
         </PartImage>
 
         <PartDraw x="0" y="0" width="450" height="450">
-            <Ellipse x="14" y="14" width="422" height="422">
-                <Stroke color="[CONFIGURATION.themeColor.2]" thickness="20" />
-            </Ellipse>
             <Ellipse x="22" y="22" width="406" height="406">
                 <Stroke color="[CONFIGURATION.themeColor.1]" thickness="3" />
             </Ellipse>
@@ -38,7 +35,7 @@
             </Ellipse>
         </PartDraw>
 
-        <Group name="circuit_seconds_ring" x="0" y="0" width="450" height="450" alpha="235">
+        <Group name="circuit_seconds_ring" x="0" y="0" width="450" height="450" alpha="190">
             <Variant mode="AMBIENT" target="alpha" value="0" />
 
             <PartDraw x="0" y="0" width="450" height="450">
@@ -49,9 +46,6 @@
                     <Stroke color="[CONFIGURATION.themeColor.2]" thickness="1" />
                 </Ellipse>
 
-                <Ellipse x="218" y="29" width="14" height="14"><Fill color="[CONFIGURATION.themeColor.2]" /><Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" /></Ellipse>
-                <Ellipse x="315" y="55" width="13" height="13"><Fill color="[CONFIGURATION.themeColor.2]" /><Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" /></Ellipse>
-                <Ellipse x="386" y="126" width="14" height="14"><Fill color="[CONFIGURATION.themeColor.2]" /><Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" /></Ellipse>
                 <Ellipse x="411" y="218" width="14" height="14"><Fill color="[CONFIGURATION.themeColor.2]" /><Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" /></Ellipse>
                 <Ellipse x="386" y="310" width="14" height="14"><Fill color="[CONFIGURATION.themeColor.2]" /><Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" /></Ellipse>
                 <Ellipse x="315" y="382" width="13" height="13"><Fill color="[CONFIGURATION.themeColor.2]" /><Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" /></Ellipse>
@@ -62,50 +56,6 @@
                 <Ellipse x="50" y="126" width="14" height="14"><Fill color="[CONFIGURATION.themeColor.2]" /><Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" /></Ellipse>
                 <Ellipse x="122" y="55" width="13" height="13"><Fill color="[CONFIGURATION.themeColor.2]" /><Stroke color="[CONFIGURATION.themeColor.0]" thickness="1" /></Ellipse>
             </PartDraw>
-
-            <Group name="seconds_trace_04" x="221" y="28" width="8" height="8" alpha="74">
-                <Transform target="x" value="225 + 194 * sin(rad((([SECOND] + 56) % 60) * 6)) - 4" />
-                <Transform target="y" value="225 - 194 * cos(rad((([SECOND] + 56) % 60) * 6)) - 4" />
-                <PartDraw x="0" y="0" width="8" height="8">
-                    <Ellipse x="0" y="0" width="8" height="8"><Fill color="[CONFIGURATION.themeColor.1]" /></Ellipse>
-                </PartDraw>
-            </Group>
-
-            <Group name="seconds_trace_03" x="220" y="27" width="10" height="10" alpha="118">
-                <Transform target="x" value="225 + 194 * sin(rad((([SECOND] + 57) % 60) * 6)) - 5" />
-                <Transform target="y" value="225 - 194 * cos(rad((([SECOND] + 57) % 60) * 6)) - 5" />
-                <PartDraw x="0" y="0" width="10" height="10">
-                    <Ellipse x="0" y="0" width="10" height="10"><Fill color="[CONFIGURATION.themeColor.1]" /></Ellipse>
-                </PartDraw>
-            </Group>
-
-            <Group name="seconds_trace_02" x="219" y="26" width="12" height="12" alpha="166">
-                <Transform target="x" value="225 + 194 * sin(rad((([SECOND] + 58) % 60) * 6)) - 6" />
-                <Transform target="y" value="225 - 194 * cos(rad((([SECOND] + 58) % 60) * 6)) - 6" />
-                <PartDraw x="0" y="0" width="12" height="12">
-                    <Ellipse x="0" y="0" width="12" height="12"><Fill color="[CONFIGURATION.themeColor.0]" /></Ellipse>
-                    <Ellipse x="3" y="3" width="6" height="6"><Fill color="[CONFIGURATION.themeColor.3]" /></Ellipse>
-                </PartDraw>
-            </Group>
-
-            <Group name="seconds_trace_01" x="218" y="25" width="14" height="14" alpha="214">
-                <Transform target="x" value="225 + 194 * sin(rad((([SECOND] + 59) % 60) * 6)) - 7" />
-                <Transform target="y" value="225 - 194 * cos(rad((([SECOND] + 59) % 60) * 6)) - 7" />
-                <PartDraw x="0" y="0" width="14" height="14">
-                    <Ellipse x="0" y="0" width="14" height="14"><Fill color="[CONFIGURATION.themeColor.0]" /></Ellipse>
-                    <Ellipse x="4" y="4" width="6" height="6"><Fill color="[CONFIGURATION.themeColor.3]" /></Ellipse>
-                </PartDraw>
-            </Group>
-
-            <Group name="seconds_trace_head" x="216" y="23" width="18" height="18" alpha="255">
-                <Transform target="x" value="225 + 194 * sin(rad([SECOND] * 6)) - 9" />
-                <Transform target="y" value="225 - 194 * cos(rad([SECOND] * 6)) - 9" />
-                <PartDraw x="0" y="0" width="18" height="18">
-                    <Ellipse x="0" y="0" width="18" height="18"><Fill color="[CONFIGURATION.themeColor.0]" /></Ellipse>
-                    <Ellipse x="3" y="3" width="12" height="12"><Fill color="[CONFIGURATION.themeColor.3]" /></Ellipse>
-                    <Ellipse x="7" y="7" width="4" height="4"><Fill color="#FFFFFF" /></Ellipse>
-                </PartDraw>
-            </Group>
         </Group>
 
         <Group name="circuit_glow" x="0" y="0" width="450" height="450" alpha="230">
@@ -126,9 +76,6 @@
                 <Line x1="112" y1="68" x2="112" y2="158">
                     <Stroke color="[CONFIGURATION.themeColor.1]" thickness="2" />
                 </Line>
-                <Line x1="338" y1="68" x2="338" y2="158">
-                    <Stroke color="[CONFIGURATION.themeColor.1]" thickness="2" />
-                </Line>
                 <Line x1="112" y1="292" x2="112" y2="382">
                     <Stroke color="[CONFIGURATION.themeColor.1]" thickness="2" />
                 </Line>
@@ -138,9 +85,6 @@
                 <Ellipse x="61" y="103" width="18" height="18">
                     <Fill color="[CONFIGURATION.themeColor.0]" />
                 </Ellipse>
-                <Ellipse x="371" y="103" width="18" height="18">
-                    <Fill color="[CONFIGURATION.themeColor.0]" />
-                </Ellipse>
                 <Ellipse x="61" y="327" width="18" height="18">
                     <Fill color="[CONFIGURATION.themeColor.0]" />
                 </Ellipse>
@@ -148,9 +92,6 @@
                     <Fill color="[CONFIGURATION.themeColor.0]" />
                 </Ellipse>
                 <Ellipse x="104" y="60" width="16" height="16">
-                    <Fill color="[CONFIGURATION.themeColor.3]" />
-                </Ellipse>
-                <Ellipse x="330" y="60" width="16" height="16">
                     <Fill color="[CONFIGURATION.themeColor.3]" />
                 </Ellipse>
                 <Ellipse x="104" y="374" width="16" height="16">
@@ -1332,14 +1273,5 @@
         </Group>
         </Group>
 
-        <PartDraw x="0" y="0" width="450" height="450" alpha="85">
-            <Variant mode="AMBIENT" target="alpha" value="20" />
-            <Ellipse x="42" y="20" width="366" height="168">
-                <Stroke color="#FFFFFF" thickness="2" />
-            </Ellipse>
-            <Line x1="112" y1="78" x2="338" y2="56">
-                <Stroke color="#FFFFFF" thickness="2" />
-            </Line>
-        </PartDraw>
     </Scene>
 </WatchFace>
